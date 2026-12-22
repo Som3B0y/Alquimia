@@ -1,0 +1,6 @@
+{
+  "name": "Alquimia",
+  "description": "Suite minimalista de herramientas PDF y convertidores locales en tu navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
